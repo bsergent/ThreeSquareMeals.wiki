@@ -13,7 +13,7 @@ The top-left slot (#1) is where the bowls go. The 2x3 in the middle (#2) is the 
 ![Cooking GUI](http://dev.bukkit.org/media/images/90/994/cookingSurfaceGUI.png)
 
 ## The Resource Pack
-If the custom resource pack is not in use on the server, the blank slots in the cooking GUI will be replaced with black stained glass panes.
+If the [[custom resource pack|Resource-Pack]] is not in use on the server, the blank slots in the cooking GUI will be replaced with black stained glass panes.
 
 ![Cooking GUI without Resource Pack](http://dev.bukkit.org/media/images/90/996/cookingSurfaceNoRP.png)
 
