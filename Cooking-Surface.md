@@ -18,4 +18,4 @@ If the custom resource pack is not in use on the server, the blank slots in the 
 ![Cooking GUI without Resource Pack](http://dev.bukkit.org/media/images/90/996/cookingSurfaceNoRP.png)
 
 ## Related
-Next, you'll want to read about how [[cooking|cooking]] itself works.
+Next, you'll want to read about how [[cooking|Cooking]] itself works.
