@@ -1,4 +1,4 @@
-The player has five nutrition meters: fruits, vegetables, grain, protein, and dairy. These can be viewed by typing the command _/nut_. The values for each food group meter will drop as time passes and can be refilled by eating food of the applicable food group. When the meters fall below a certain threshold (eighteen marks each by default), the player's maximum health begins to decrease as well to a minimum of three hearts.
+The player has five nutrition meters: fruit, vegetable, grain, protein, and dairy. These can be viewed by typing the command _/nut_. The values for each food group meter will drop as time passes and can be refilled by eating food of the applicable food group. When the meters fall below a certain threshold (eighteen marks each by default), the player's maximum health begins to decrease as well to a minimum of three hearts.
 
 ![Nutrition meters in chat](http://dev.bukkit.org/media/images/90/997/nutritionMeters.png)
 
