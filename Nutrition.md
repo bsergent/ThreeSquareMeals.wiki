@@ -14,7 +14,7 @@ Players can refill the meters by simply eating foods in the needed food group. T
 ## Nutritional Values
 Values are per portion. For example, steak restores four marks to the protein meter if eaten all at once. If it is instead included in a meal, it will restore two marks for two portions.
 
-Food | Hunger | Saturation | Portions | Fruit | Vegetable | Grain | Protein | Dairy
+Food | Hunger | Saturation | Portions | F | V | G | P | D
 --- | --- | --- | --- | --- | --- | --- | --- | ---
 Apple | 4 | 2.4 | 0.3 | 4 | 0 | 0 | 0 | 0
 Steak | 8 | 12.8 | 2.0 | 0 | 0 | 0 | 4 | 0
