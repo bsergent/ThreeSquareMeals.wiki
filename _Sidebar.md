@@ -14,4 +14,4 @@
 
 ### Misc
 * [[How to Help|How-to-Help]]
-* [Report Bug](https://github.com/bsergent/ThreeSquareMeals/issues)
+* [Report Bug](https://github.com/bsergent/ThreeSquareMeals/issues/new)
