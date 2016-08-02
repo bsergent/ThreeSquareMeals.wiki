@@ -1,6 +1,6 @@
 One goal of this plugin is to fit seamlessly into the feel of Minecraft. A major way to do this is with custom GUIs that don't feature a ton of glass panes. This resource pack changes the model and texture for barrier blocks to create blank inventory slots to give the impression of completely custom GUIs. To use it, just add this resource pack to your server's resource pack and enable this option in the ThreeSquareMeals config.
 
-[Download Resource Pack](http://dropbox.com)
+[Download Resource Pack](https://dl.dropboxusercontent.com/u/7798886/ThreeSquareMeals.zip)
 
 With | Without
 --- | ---
