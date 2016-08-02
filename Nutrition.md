@@ -17,7 +17,41 @@ Values are per portion. For example, steak restores four marks to the protein me
 Food | Hunger | Saturation | Portions | F | V | G | P | D
 --- | --- | --- | --- | --- | --- | --- | --- | ---
 Apple | 4 | 2.4 | 0.3 | 4 | 0 | 0 | 0 | 0
-Steak | 8 | 12.8 | 2.0 | 0 | 0 | 0 | 4 | 0
+Baked Potato| 5 | 6.0 | 0.7 | 0 | 3 | 0 | 1 | 0
+Beetroot | 1 | 1.2 | 0.6 | 0 | 5 | 0 | 1 | 0
+Beetroot Seeds | 1 | 0.5 | 0.2 | 0 | 1 | 0 | 0 | 0
+Beetroot Soup | 6 | 7.2 | 1.7 | 0 | 6 | 0 | 1 | 0
+Bread | 5 | 6.0 | 1.2 | 0 | 0 | 5 | 0 | 0
+Brown Mushroom | 1 | 0.5 | 0.3 | 0 | 1 | 0 | 1 | 0
+Cake (Whole) | 14 | 2.8 | 6.0 | 0 | 0 | 5 | 1 | 3
+Carrot | 3 | 3.6 | 0.5 | 0 | 2 | 0 | 0 | 0
+Chorus Fruit | 4 | 2.4 | 0.8 | 4 | 0 | 0 | 0 | 0
+Cooked Chicken | 6 | 7.2 | 1.8 | 0 | 0 | 0 | 3 | 0
+Cooked Fish | 5 | 6.0 | 1.0 | 0 | 0 | 0 | 3 | 0
+Cooked Mutton | 6 | 9.6 | 1.8 | 0 | 0 | 0 | 3 | 0
+Cooked Pork | 8 | 12.8 | 2.0 | 0 | 0 | 0 | 4 | 0
+Cooked Rabbit | 5 | 6.0 | 1.5 | 0 | 0 | 0 | 3 | 0
+Cooked Steak | 8 | 12.8 | 2.0 | 0 | 0 | 0 | 4 | 0
+Cookie | 2 | 0.4 | 0.5 | 0 | 0 | 1 | 0 | 0
+Egg | 2 | 0.8 | 0.8 | 0 | 0 | 0 | 2 | 0
+Golden Apple | 4 | 9.6 | 0.8 | 7 | 1 | 1 | 1 | 1
+Golden Carrot | 6 | 14.4 | 0.7 | 1 | 7 | 1 | 1 | 1
+Leaves | 1 | 0.5 | 0.2 | 0 | 1 | 0 | 0 | 0
+Tall Grass | 1 | 0.5 | 0.2 | 0 | 1 | 0 | 0 | 0
+Melon Slice | 2 | 1.2 | 0.3 | 4 | 0 | 0 | 0 | 0
+Melon Seeds | 1 | 0.5 | 0.2 | 0 | 1 | 0 | 0 | 0
 Milk | 2 | 4.0 | 2.0 | 0 | 0 | 0 | 0 | 3
 Mushroom Soup | 6 | 7.2 | 1.0 | 0 | 2 | 0 | 1 | 0
+Nether Wart | 2 | 1.2 | 0.3 | 4 | 0 | 0 | 1 | 0
+Potato | 1 | 0.6 | 0.7 | 0 | 1 | 0 | 0 | 0
+Pumpkin | 2 | 1.8 | 0.9 | 0 | 3 | 0 | 0 | 0
+Pumpkin Pie | 8 | 4.8 | 1.4 | 0 | 5 | 0 | 0 | 0
+Pumpkin Seeds | 1 | 0.5 | 0.2 | 0 | 1 | 0 | 0 | 0
+Rabbit Stew | 10 | 12.0 | 1.0 | 0 | 1 | 0 | 4 | 0
+Red Mushroom | 1 | 0.5 | 0.3 | 0 | 1 | 0 | 1 | 0
+Rotten Flesh | 4 | 0.8 | 0.8 | 0 | 0 | 0 | 1 | 0
+Spider Eye | 4 | 0.8 | 0.8 | 0 | 0 | 0 | 1 | 0
+Sugar | 1 | 0.5 | 0.3 | 0 | 0 | 0 | 0 | 0
+Vine | 1 | 0.5 | 0.2 | 0 | 1 | 0 | 0 | 0
 Wheat | 1 | 2.2 | 0.5 | 0 | 0 | 2 | 0 | 0
+Wheat Seeds | 1 | 0.5 | 0.2 | 0 | 1 | 0 | 0 | 0
