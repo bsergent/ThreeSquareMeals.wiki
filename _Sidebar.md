@@ -1,9 +1,9 @@
 ![Logo](http://dev.bukkit.org/media/images/90/992/ThreeSquareMeals_Logo.png)
 
 ### Mechanics
-* [[Nutrition|Nutrition]]
 * [[Cooking Surface|Cooking-Surface]]
 * [[Cooking|Cooking]]
+* [[Nutrition|Nutrition]]
 
 ### Plugin
 * [[Setup Guide]]
