@@ -1,5 +1,5 @@
 ## Downloading
-You can download the latest jar on [BukkitDev](https://dev.bukkit.org/bukkit-plugins/threesquaremeals/files/) or here on [GitHub](https://github.com/bsergent/ThreeSquareMeals/releases).
+You can download the latest jar on [BukkitDev](https://dev.bukkit.org/bukkit-plugins/threesquaremeals/files/) or here on [GitHub](https://github.com/bsergent/ThreeSquareMeals/releases). Just place the jar in your plugins folder and restart the server.
 
 ## Analytics System
 This plugin sends statistical information to mcstats.org to create graphs like the one displayed below. To disable this, change the line `opt-out: false` to `opt-out: true` in the _config.yml_ inside the PluginMetrics folder in your plugins folder. 
