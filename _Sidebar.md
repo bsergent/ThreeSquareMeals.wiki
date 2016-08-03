@@ -6,11 +6,12 @@
 * [[Cooking|Cooking]]
 
 ### Plugin
-* [[Commands|Commands]]
-* [[Permissions|Permissions]]
-* [[Configuration|Configuration]]
+* [[Setup Guide]]
+* [[Commands]]
+* [[Permissions]]
+* [[Configuration]]
 * Localization
-* [[Resource Pack|Resource-Pack]]
+* [[Resource Pack]]
 
 ### Misc
 * [[How to Help|How-to-Help]]
