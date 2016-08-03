@@ -1,7 +1,6 @@
-# ThreeSquareMeals Wiki
+Welcome to the wiki for the ThreeSquareMeals Bukkit plugin, a plugin created to encourage players to vary their diet instead of just carrying around a stack of cooked steak.
 
-Hello and welcome!
-
-This is the wiki for the ThreeSquareMeals plugin and includes details on the mechanics of the plugin. Follow the links in the sidebar to the right to get started!
-
--->
+## Getting Started
+Server Owners | Players
+--- | ---
+[[Setup Guide]] | [[Mechanics|cooking-surface]]
