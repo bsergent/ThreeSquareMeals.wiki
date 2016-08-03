@@ -7,8 +7,7 @@
 
 ### Plugin
 * [[Setup Guide]]
-* [[Commands]]
-* [[Permissions]]
+* [[Commands & Permissions|Commands]]
 * [[Configuration]]
 * Localization
 * [[Resource Pack]]
