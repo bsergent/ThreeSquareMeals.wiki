@@ -2,6 +2,8 @@ One goal of this plugin is to fit seamlessly into the feel of Minecraft. A major
 
 [Download Resource Pack](https://dl.dropboxusercontent.com/u/7798886/ThreeSquareMeals.zip)
 
+This link won't be changing anytime soon, so it's safe to use as the URL for your server resource pack if you like.
+
 With | Without
 --- | ---
 ![Nice, clean GUI](http://dev.bukkit.org/media/images/90/994/cookingSurfaceGUI.png) | ![Glass panes everywhere](http://dev.bukkit.org/media/images/90/996/cookingSurfaceNoRP.png)
