@@ -8,7 +8,9 @@ If you're well versed in a language other than English, you can help me translat
 If you're good at documenting problems, you can [report any bugs](https://github.com/bsergent/ThreeSquareMeals/issues/new) you find. 
 
 ## Generous People
-If you've got plenty of money, you could donate some of it to me because college makes me poor. I'll add a PayPal donation link at some point.
+If you've got plenty of money, you could donate some of it to me because college makes me poor.
+
+[![Donate](https://www.paypal.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=G8B2HVKMFFVFE)
 
 ## Socializers
 If you can't or don't want to help in the other ways, you could always spread the word to your friends!
