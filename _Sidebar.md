@@ -9,6 +9,7 @@
 * [[Setup Guide]]
 * [[Commands & Permissions|Commands]]
 * [[Configuration]]
+* [[Changelog]]
 * Localization
 * [[Resource Pack]]
 
