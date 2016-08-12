@@ -1,9 +1,10 @@
 ![Logo](http://dev.bukkit.org/media/images/90/992/ThreeSquareMeals_Logo.png)
 
 ### Mechanics
-* [[Cooking Surface|Cooking-Surface]]
-* [[Cooking|Cooking]]
-* [[Nutrition|Nutrition]]
+* [[Cooking Surface]]
+* [[Cooking]]
+* [[Nutrition]]
+* [[Aftertaste]]
 
 ### Plugin
 * [[Setup Guide]]
@@ -14,5 +15,5 @@
 * [[Resource Pack]]
 
 ### Misc
-* [[How to Help|How-to-Help]]
+* [[How to Help]]
 * [Report Bug](https://github.com/bsergent/ThreeSquareMeals/issues/new)
