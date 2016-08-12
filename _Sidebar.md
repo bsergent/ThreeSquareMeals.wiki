@@ -10,7 +10,7 @@
 * [[Setup Guide]]
 * [[Commands & Permissions|Commands]]
 * [[Configuration]]
-* [[Changelog]]
+* [Changelog](https://github.com/bsergent/ThreeSquareMeals/releases)
 * Localization
 * [[Resource Pack]]
 
