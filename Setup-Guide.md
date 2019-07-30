@@ -10,7 +10,7 @@ There is an optional [[resource pack]] for this plugin which makes the GUI look 
 
 With | Without
 --- | ---
-![Nice, clean GUI](http://dev.bukkit.org/media/images/90/994/cookingSurfaceGUI.png) | ![Glass panes everywhere](http://dev.bukkit.org/media/images/90/996/cookingSurfaceNoRP.png)
+![Nice, clean GUI](https://media.forgecdn.net/attachments/124/417/cookingSurfaceGUI.png) | ![Glass panes everywhere](https://media.forgecdn.net/attachments/124/415/cookingSurfaceNoRP.png)
 `useRetexturedBarriers: true` | `useRetexturedBarriers: false`
 
 ## Config
