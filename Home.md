@@ -3,6 +3,6 @@ Welcome to the wiki for the ThreeSquareMeals Bukkit plugin, a plugin created to 
 ## Getting Started
 Server Owners | Players
 --- | ---
-[[Setup Guide]] | [[Mechanics|cooking-surface]]
+[[Setup Guide]] | [[Mechanics\|cooking-surface]]
 
 ![Give stew a use](https://www.minecraftskinstealer.com/achievement/a.php?i=39&h=ThreeSquareMeals&t=Give+stew+a+use)
