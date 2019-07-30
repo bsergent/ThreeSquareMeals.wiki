@@ -6,6 +6,6 @@ This link won't be changing anytime soon, so it's safe to use as the URL for you
 
 With | Without
 --- | ---
-![Nice, clean GUI](http://dev.bukkit.org/media/images/90/994/cookingSurfaceGUI.png) | ![Glass panes everywhere](http://dev.bukkit.org/media/images/90/996/cookingSurfaceNoRP.png)
+![Nice, clean GUI](https://media.forgecdn.net/attachments/124/417/cookingSurfaceGUI.png) | ![Glass panes everywhere](https://media.forgecdn.net/attachments/124/415/cookingSurfaceNoRP.png)
 
 This great model and texture are not originally mine, although I did have to toy with them a bit to make them compatible with more recent versions of Minecraft. They were created for the revolutionary plugin [Craftomated](https://www.spigotmc.org/resources/craftomated-cables-quarries-jetpacks-electric-tools-and-more-early-alpha.15065/) by Oberdiah. He then released them to the public to further what server-side plugins were capable of allowing plugins like this to flourish.
